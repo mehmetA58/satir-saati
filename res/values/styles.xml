@@ -1,0 +1,9 @@
+<resources>
+    <style name="ClockBase" parent="@android:style/Theme.Material.Light.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#FBF6EA</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#884026</item>
+    </style>
+    <style name="Clock" parent="ClockBase"/>
+</resources>

@@ -1,0 +1,41 @@
+Ali|Kürk Mantolu Madonna|Sabahattin Ali
+SF|Semaver|Sait Faik Abasıyanık
+SK|Son Kuşlar|Sait Faik Abasıyanık
+SS|Seçme Hikâyeler|Sait Faik Abasıyanık
+RA|Araba Sevdası|Recaizade Mahmut Ekrem
+ER|Eylül|Mehmet Rauf
+SY|Son Yıldız|Mehmet Rauf
+SA|İçimizdeki Şeytan|Sabahattin Ali
+HT|Huzur|Ahmet Hamdi Tanpınar
+AH|Saatleri Ayarlama Enstitüsü|Ahmet Hamdi Tanpınar
+NH|Memleketimden İnsan Manzaraları|Nâzım Hikmet
+PS|Matmazel Noraliya’nın Koltuğu|Peyami Safa
+KV|Kara Kitap|Orhan Pamuk
+Cev|Cevdet Bey ve Oğulları|Orhan Pamuk
+Kuk|Kukla|Ahmet Ümit
+Fati|Fatih-Harbiye|Peyami Safa
+Sel|Selma ve Gölgesi|Peyami Safa
+Alem|Alemdağ’da Var Bir Yılan|Sait Faik Abasıyanık
+NazAll|Tüm Şiirleri|Nâzım Hikmet
+Omer|Balkan Savaşı Günlüğü|Ömer Seyfettin
+Ag|Hadi Gidelim|Adalet Ağaoğlu
+Nev|Aşkımız Eski Bir Roman|Ahmet Ümit
+Kar|Kar|Orhan Pamuk
+Luz|Lüzumsuz Adam|Sait Faik Abasıyanık
+Dun|Yeni Dünya|Sabahattin Ali
+Elk|El Kızı|Orhan Kemal
+Buy|Büyük Saat|Turgut Uyar
+Kard|Kardeşimin Hikâyesi|Zülfü Livaneli
+Ada|Son Ada’nın Çocukları|Zülfü Livaneli
+Kafam|Kafamda Bir Tuhaflık|Orhan Pamuk
+Anah|Agatha’nın Anahtarı|Ahmet Ümit
+Oyun|Oyunlar|Hüseyin Rahmi Gürpınar
+Yal|Yalnızız|Peyami Safa
+Yas|Yaşamak|Cahit Zarifoğlu
+Kav|Kavim|Ahmet Ümit
+Ileri|Yaşadığım İstanbul|Selim İleri
+Gun|Günlükler|Kâzım Karabekir
+Dam|Damla Damla Günler 2|Adalet Ağaoğlu
+Ser|Serenad|Zülfü Livaneli
+Yusuf|Kuyucaklı Yusuf|Sabahattin Ali
+Ben|Ben Bir Ağacım|Orhan Pamuk

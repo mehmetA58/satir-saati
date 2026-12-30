@@ -1,0 +1,17 @@
+.DS_Store
+.idea/
+.gradle/
+build/
+out/
+*.class
+*.apk
+*.aab
+*.apks
+*.jks
+*.p12
+*.keystore
+*.pass
+*.pem
+*.key
+.env*
+local.properties
